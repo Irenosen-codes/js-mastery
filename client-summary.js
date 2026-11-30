@@ -10,7 +10,8 @@ const client1 = {
     projects : [
         {title : "Logo", fee : 300, paid : true},
         {title : "Reel", fee : 900, paid : false},
-        {title : "Poster", fee : 200, paid : true}
+        {title : "Poster", fee : 200, paid : true},
+        {title : "Flyer", fee : 100, paid : false}
     ]
 }
 
@@ -52,6 +53,20 @@ so a contact.email for client2 would crash */
         }
 
     }
+
+    /* for (let project of client.projects) {
+  total += project.fee;
+
+  let status = "";
+  if (project.paid) {
+    status = "paid";
+  } else {
+    status = "unpaid";
+    unpaid += project.fee;
+  }
+
+  console.log("- " + project.title + ": " + project.fee + " (" + status + ")");
+}*/
 
     console.log("Total: " + total);
     console.log("Unpaid: " + unpaid);
