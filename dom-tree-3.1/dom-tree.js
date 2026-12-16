@@ -1,0 +1,10 @@
+"use strict";
+
+
+
+console.log(`${document.body.firstElementChild.firstElementChild.nodeName}: ${document.body.firstElementChild.firstElementChild.firstChild.nodeValue} | parent: ${document.body.firstElementChild.nodeName}`)
+console.log(`${document.body.firstElementChild.nextElementSibling.firstElementChild.firstElementChild.nodeName}: ${document.body.firstElementChild.nextElementSibling.firstElementChild.firstElementChild.firstChild.nodeValue} | parent: ${document.body.firstElementChild.nextElementSibling.firstElementChild.nodeName}`);
+console.log(`${document.body.firstElementChild.nextElementSibling.firstElementChild.nextElementSibling.firstElementChild.nodeName}: ${document.body.firstElementChild.nextElementSibling.firstElementChild.nextElementSibling.firstElementChild.firstChild.nodeValue} | parent: ${document.body.firstElementChild.nextElementSibling.firstElementChild.nextElementSibling.nodeName}`);
+console.log(`${document.body.firstElementChild.nextElementSibling.lastElementChild.firstElementChild.nodeName}: ${document.body.firstElementChild.nextElementSibling.lastElementChild.firstElementChild.firstChild.nodeValue} | parent: ${document.body.firstElementChild.nextElementSibling.lastElementChild.nodeName}`);
+console.log(`${document.body.firstElementChild.nextElementSibling.lastElementChild.lastElementChild.firstElementChild.nodeName}: ${document.body.firstElementChild.nextElementSibling.lastElementChild.lastElementChild.firstElementChild.firstChild.nodeValue} | parent: ${document.body.firstElementChild.nextElementSibling.lastElementChild.lastElementChild.nodeName}`);
+console.log(`${document.body.firstElementChild.nextElementSibling.nextElementSibling.firstElementChild.nodeName}: ${document.body.firstElementChild.nextElementSibling.nextElementSibling.firstElementChild.firstChild.nodeValue} | parent: ${document.body.firstElementChild.nextElementSibling.nextElementSibling.nodeName}`)
